@@ -1,6 +1,6 @@
 # IPTV Air · Android TV / Google TV
 
-**[Pobierz APK · Download APK](https://github.com/z5z/iptv-air-releases/releases/latest)**
+**[Wydania APK · APK releases](https://github.com/z5z/iptv-air-releases/releases)**
 
 ## Polski
 
